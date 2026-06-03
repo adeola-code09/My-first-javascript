@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first javascript class</title>
+    <link rel="stylesheet" href="script">
+</head>
+
+<body>
+
+    <script>
+
+        function add() {
+            let v1 = Number(f1.value);
+            let v2 = Number(f2.value);
+            let r = v1 + v2;
+            result.value = r;
+        }
+        function sub() {
+            let v1 = f1.value;
+            let v2 = f2.value;
+            let r = v1 - v2;
+            result.value = r;
+        }
+        function mul() {
+            let v1 = f1.value;
+            let v2 = f2.value;
+            let r = v1 * v2;
+            result.value = r;
+        }
+        function div() {
+            let v1 = f1.value;
+            let v2 = f2.value;
+            let r = v1 / v2;
+            result.value = r;
+        }
+    </script>
+
+    value 1: <input type="text" id="f1" /><br>
+    Value 2: <input type="text" id="f2" /><br>
+    Result: <input type="text" id="result" /><br>
+
+    <button onclick="sub()">-</button>
+    <button onclick="add()">+</button>
+    <button onclick="div()">/</button>
+    <button onclick="mul()">*</button>
+
+
+</body>
+
+</html>
